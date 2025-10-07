@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>احجز فندقك - دليلك للسفر الذكي</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      direction: rtl;
+      color: #333;
+      background-color: #f9f9f9;
+    }
+
+    header {
+      background: #fff;
+      border-bottom: 2px solid #f4d35e;
+      text-align: center;
+      padding: 20px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 30px;
+      color: #003366;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      color: #003366;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a.active,
+    nav a:hover {
+      color: #f4d35e;
+    }
+
+    /* البانر */
+    .hero {
+      background: url('https://images.pexels.com/photos/258154/pexels-photo-258154.jpeg') no-repeat center center;
+      background-size: cover;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #fff;
+      position: relative;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.25);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero h2 {
+      font-size: 42px;
+      background: rgba(255, 255, 255, 0.85);
+      color: #003366;
+      padding: 20px 30px;
+      border-radius: 12px;
+    }
+
+    .btn {
+      background-color: #f4d35e;
+      color: #003366;
+      padding: 14px 28px;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      margin-top: 20px;
+      display: inline-block;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #e1bc29;
+      transform: scale(1.05);
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+      text-align: center;
+    }
+
+    h2 {
+      font-size: 30px;
+      margin-bottom: 20px;
+      color: #003366;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.8;
+      margin-bottom: 20px;
+    }
+
+    .destinations {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .card {
+      background-color: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .card h3 {
+      margin-top: 0;
+      color: #f4d35e;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #003366;
+      color: #fff;
+      padding: 20px;
+      margin-top: 60px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>✈️ دليلك للسفر الذكي</h1>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="hotels.html" class="active">الفنادق</a>
+      <a href="flights.html">حجز طيران</a>
+      <a href="products.html">أشهر مواقع التسوق</a>
+      <a href="contact.html">تواصل معنا</a>
+    </nav>
+  </header>
+
+  <!-- بانر -->
+  <section class="hero">
+    <div class="hero-content">
+      <h2>منتجعات فاخرة بإطلالة نهارية رائعة 🌴☀️</h2>
+      <a class="btn" href="https://www.booking.com/index.html?aid=638437" target="_blank">احجز الآن</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>وجهات مميزة 🌍</h2>
+    <div class="destinations">
+      <div class="card"><h3>الغردقة</h3><p>منتجعات مذهلة على البحر الأحمر بأسعار لا تُفوت.</p></div>
+      <div class="card"><h3>شرم الشيخ</h3><p>الوجهة الأولى لعشاق الغوص والأنشطة البحرية.</p></div>
+      <div class="card"><h3>دبي</h3><p>فنادق ناطحات السحاب وتجربة تسوق فريدة من نوعها.</p></div>
+      <div class="card"><h3>مكة والمدينة</h3><p>احجز قرب الحرم المكي والنبوي بسهولة وراحة.</p></div>
+      <div class="card"><h3>العين السخنة</h3><p>أجواء البحر الأحمر على بُعد خطوات من القاهرة.</p></div>
+      <div class="card"><h3>دهب</h3><p>جنة الغواصين ومحبي الهدوء على خليج العقبة.</p></div>
+      <div class="card"><h3>الإسكندرية</h3><p>مدينة البحر والتاريخ والثقافة بطابع مصري أصيل.</p></div>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 دليلك للسفر الذكي - جميع الحقوق محفوظة
+  </footer>
+
+</body>
+</html>

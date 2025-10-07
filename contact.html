@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>تواصل معنا - دليلك للسفر الذكي</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(to right, #e0f7fa, #f1f8ff); /* خلفية فاتحة وناعمة */
+      color: #333;
+      direction: rtl;
+    }
+
+    header {
+      background-color: #ffffffcc;
+      border-bottom: 2px solid #f4d35e;
+      padding: 20px;
+      text-align: center;
+      backdrop-filter: blur(6px);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    header h1 {
+      margin: 0;
+      color: #004aad;
+      font-size: 30px;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      color: #004aad;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover,
+    nav a.active {
+      color: #f4d35e;
+    }
+
+    .contact-section {
+      background-color: #ffffffcc;
+      padding: 50px 20px;
+      max-width: 600px;
+      margin: 50px auto;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+      animation: fadeIn 1.2s ease-in-out;
+    }
+
+    .contact-section h2 {
+      font-size: 26px;
+      margin-bottom: 20px;
+      color: #004aad;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      text-align: right;
+    }
+
+    input, textarea {
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 16px;
+      width: 100%;
+    }
+
+    textarea {
+      height: 120px;
+      resize: vertical;
+    }
+
+    .btn {
+      background-color: #f4d35e;
+      color: #003366;
+      padding: 14px;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #e1bc29;
+      transform: scale(1.05);
+    }
+
+    footer {
+      background-color: #004aad;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 60px;
+    }
+
+    /* أنيميشن */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>✈️ دليلك للسفر الذكي</h1>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="hotels.html">الفنادق</a>
+      <a href="flights.html">حجز طيران</a>
+      <a href="products.html">أشهر مواقع التسوق</a>
+      <a href="contact.html" class="active">تواصل معنا</a>
+    </nav>
+  </header>
+
+  <div class="contact-section">
+    <h2>راسلنا الآن 💬</h2>
+    <form onsubmit="alert('تم إرسال رسالتك بنجاح!'); return false;">
+      <input type="text" placeholder="الاسم بالكامل" required />
+      <input type="email" placeholder="البريد الإلكتروني" required />
+      <textarea placeholder="اكتب رسالتك هنا..." required></textarea>
+      <button type="submit" class="btn">إرسال</button>
+    </form>
+  </div>
+
+  <footer>
+    &copy; 2025 دليلك للسفر الذكي - جميع الحقوق محفوظة
+  </footer>
+
+</body>
+</html>
